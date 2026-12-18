@@ -1,4 +1,41 @@
 publication:
+  - year: '2027'
+    pubs:
+      - title: "Examining How GLP-1 Use Changes Food Tracking"
+        image: chi27_glp1.png
+        gif: chi27_glp1.gif
+        authors:
+          - Weijun Li
+          - Alyson Yin
+          - Aaron Lin
+          - Daniel A. Epstein
+        id: chi27_glp1
+        venue: CHI 2027
+        venue_full: Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems
+        abstract: A survey of 183 U.S. adults, 18 interviews, 29 apps, and 4,885 app reviews on how GLP-1 medications change food tracking. While on the medication, people tracked to make sure they ate enough, to understand how their body responded, and to judge whether the drug was working. After stopping, many kept what they had learned but struggled with hunger coming back.
+        category:
+          - health
+        featured: true
+
+      - title: "Women's Health in HCI: A Systematic Review"
+        image: womens_health.png
+        gif: womens_health.gif
+        pdf_soon: true
+        authors:
+          - Ziqi Yang
+          - Weijun Li
+          - Seungmin Jeong
+          - Jamie Lee
+          - Yunan Chen
+          - Daniel A. Epstein
+        venue: CHI 2027
+        venue_full: Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems
+        abstract: A review of 320 HCI papers on women's health, from menstruation and pregnancy to menopause. Fertility and pregnancy draw the most attention and mobile apps are the most common technology, while most studies stay at the formative design stage.
+        category:
+          - health
+        featured: true
+
+
   - year: '2026'
     pubs:
       - title: "Supporting The Many Lives of Personal Data with Rebite: LLM-Powered Goal-Directed Framing in Food Journaling"

@@ -26,6 +26,9 @@
       {% if paper.id %}
       <a href="{{ '/assets/pdf/' | append: paper.id | append: '.pdf' | relative_url }}"><i class="fa-solid fa-file"></i>&nbsp;&nbsp;PDF</a>&nbsp;&nbsp;&nbsp;&nbsp;
       {% endif %}
+      {% if paper.pdf_soon %}
+      <span style="opacity: .6;"><i class="fa-solid fa-file"></i>&nbsp;&nbsp;PDF coming soon</span>&nbsp;&nbsp;&nbsp;&nbsp;
+      {% endif %}
       {% if paper.doi %}
       <a href="{{ paper.doi }}"><i class="fa-solid fa-link"></i>&nbsp;&nbsp;DOI</a>&nbsp;&nbsp;&nbsp;&nbsp;
       {% endif %}
