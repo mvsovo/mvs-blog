@@ -1,6 +1,4 @@
 list: # newest first, dates in YYYY-MM-DD
-  - title: "Three CHI 2027 papers accepted, including my first-author one on GLP-1 and food tracking 🎉"
-    date: 2026-12-18
   - title: "See you in Detroit for UIST 2026 🎉"
     date: 2026-07-15
   - title: "Genetic health survey accepted to AMIA 2026 🧬"
@@ -9,3 +7,16 @@ list: # newest first, dates in YYYY-MM-DD
     date: 2025-10-18
   - title: "CHI 2025 in Yokohama, at the CFP workshop 🇯🇵"
     date: 2025-04-27
+  - title: "Moved to Irvine and started the Ph.D. 🌴"
+    detail: "After my master's, I took the longest break of my life and now moved to Irvine!"
+    date: 2024-09-05
+  - title: "Two co-authored CHI papers accepted 🎉"
+    date: 2024-01-19
+  - title: "Presented at CSCW 2023 in Minneapolis 📄"
+    date: 2023-10-13
+  - title: "Presented a poster at IDC 2023 in Chicago 🏙️"
+    date: 2023-06-15
+  - title: "Visited Notre Dame to work with Toby 👩‍💻"
+    date: 2023-05-25
+  - title: "My CSCW paper on virtual intimacy got in 💌"
+    date: 2022-12-01
